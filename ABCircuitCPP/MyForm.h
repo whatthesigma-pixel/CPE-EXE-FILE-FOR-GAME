@@ -66,6 +66,7 @@ namespace TicTacToeCpp {
 			// Initialize 7x7 board with default Battery (3,0) and Lightbulb (3,6)
 			ResetBoard();
 
+
 			// Populate the 5x2 left sidebar inventory ONLY with non-wire components
 			sidebarGrid = gcnew array<int, 2>(5, 2);
 			sidebarGrid[0, 0] = 3; // Resistor
@@ -194,6 +195,19 @@ namespace TicTacToeCpp {
 			boardGrid = gcnew array<int, 2>(7, 7);
 			boardGrid[3, 0] = 4; // Default Battery
 			boardGrid[3, 6] = 5; // Default Lightbulb
+		}
+
+		void ClearAll()
+		{
+			levelAdvanceTimer->Stop();
+			isDragging = false;
+			draggedFromBoard = false;
+			draggedItemType = 0;
+			dragSourceRow = -1;
+			dragSourceCol = -1;
+
+			ResetBoard();
+			gameImage->Invalidate();
 		}
 
 		bool IsBlocked(int row, int col)
@@ -455,9 +469,7 @@ namespace TicTacToeCpp {
 				// Clicking the red trash can resets the whole board
 				if (trashRect.Contains(e->Location))
 				{
-					levelAdvanceTimer->Stop();
-					ResetBoard();
-					gameImage->Invalidate();
+					ClearAll();
 					return;
 				}
 
