@@ -17,6 +17,26 @@
 		<Content Include="..\Images\Wire.png" Link="Images\Wire.png">
 			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 		</Content>
+
+		<Content Include="..\Images\Level_2.png" Link="Images\Level_2.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+
+		<Content Include="..\Images\Level_3.png" Link="Images\Level_3.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		
+		<Content Include="..\Images\Start_Screen.png" Link="Images\Start_Screen.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		
+		<Content Include="..\Images\Level_Screen.png" Link="Images\Level_Screen.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		
+		<Content Include="..\Images\Resistor.png" Link="Images\Resistor.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
 	</ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\ABCircuitCPP\ABCircuitCPP.vcxproj" />
