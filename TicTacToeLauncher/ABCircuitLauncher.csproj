@@ -22,6 +22,30 @@
 			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 		</Content>
 
+		<Content Include="..\Images\One_Star.png" Link="Images\One_Star.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		
+		<Content Include="..\Images\Two_Star.png" Link="Images\Two_Star.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+
+		<Content Include="..\Images\Start_Screen_Updated.png" Link="Images\Start_Screen_Updated.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+
+		<Content Include="..\Images\Level_1.png" Link="Images\Level_1.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+
+		<Content Include="..\Images\Updated_Instructions.png" Link="Images\Updated_Instructions.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		
+		<Content Include="..\Images\Three_Star.png" Link="Images\Three_Star.png">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+
 		<Content Include="..\Images\Level_3.png" Link="Images\Level_3.png">
 			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 		</Content>
