@@ -26,6 +26,7 @@
     <RootNamespace>TicTacToeCpp</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
     <TargetFramework>net10.0</TargetFramework>
+	<RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
     <ProjectName>ABCircuitCPP</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
