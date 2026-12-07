@@ -799,7 +799,8 @@ namespace TicTacToeCpp {
 				int row = (e->Y - boardRect.Top) * 7 / boardRect.Height;
 
 				if (row >= 0 && row < 7 && col >= 0 && col < 7 &&
-					boardGrid[row, col] != 0 && !IsFixedLevel3Resistor(row, col))
+					(boardGrid[row, col] == 1 || boardGrid[row, col] == 3) &&
+					!IsFixedLevel3Resistor(row, col))
 				{
 					isDragging = true;
 					draggedItemType = boardGrid[row, col];
@@ -951,18 +952,6 @@ namespace TicTacToeCpp {
 						if (draggedFromBoard && dragSourceRow >= 0 && dragSourceCol >= 0)
 						{
 							boardGrid[dragSourceRow, dragSourceCol] = 0;
-						}
-
-						if (draggedItemType == 4 || draggedItemType == 5)
-						{
-							for (int r = 0; r < 7; r++)
-							{
-								for (int c = 0; c < 7; c++)
-								{
-									if (boardGrid[r, c] == draggedItemType)
-										boardGrid[r, c] = 0;
-								}
-							}
 						}
 
 						boardGrid[targetRow, targetCol] = draggedItemType;
